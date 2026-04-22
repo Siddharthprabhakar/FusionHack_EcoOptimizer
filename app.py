@@ -299,9 +299,6 @@ def inject_css():
         box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.08);
         height: 16px !important; width: 16px !important;
     }}
-    .stSlider [data-baseweb="slider"] > div > div > div {{
-        background: {PALETTE['accent']} !important;
-    }}
     .stSlider [data-testid="stTickBarMin"],
     .stSlider [data-testid="stTickBarMax"] {{
         color: {PALETTE['ink_subtle']} !important;
